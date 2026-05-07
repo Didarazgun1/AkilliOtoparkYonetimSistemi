@@ -45,6 +45,3 @@ Akıllı Otopark Yönetim Sistemi ile araç giriş-çıkış işlemleri, otopark
 - Hayat Yücel
 - Gökhan Tonkal
 
-## Not
-
-Bu proje eğitim amacıyla geliştirilmiştir.
